@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Highlight.js Dark Theme Overrides */
+.hljs {
+  background: transparent !important;
+  color: #e4e4e7 !important;
+}
+
+.hljs-keyword, .hljs-selector-tag, .hljs-subst {
+  color: #f43f5e !important;
+}
+
+.hljs-string, .hljs-title, .hljs-section, .hljs-attribute, .hljs-literal, .hljs-template-tag, .hljs-template-variable, .hljs-type, .hljs-addition {
+  color: #10b981 !important;
+}
+
+.hljs-comment, .hljs-quote, .hljs-deletion, .hljs-meta {
+  color: #71717a !important;
+}
+
+.hljs-number, .hljs-regexp, .hljs-link {
+  color: #fbbf24 !important;
+}
+
+.hljs-function .hljs-keyword, .hljs-class .hljs-title {
+  color: #38bdf8 !important;
+}
+
+/* Markdown Specific Typography & Component Styling (Sprint 2.5) */
+.prose-custom h1 {
+  @apply text-xl font-bold text-zinc-100 mt-6 mb-3 border-b border-zinc-800 pb-2 tracking-tight;
+}
+
+.prose-custom h2 {
+  @apply text-lg font-semibold text-zinc-200 mt-5 mb-2.5 tracking-tight;
+}
+
+.prose-custom h3 {
+  @apply text-base font-medium text-zinc-300 mt-4 mb-2;
+}
+
+.prose-custom p {
+  @apply leading-relaxed text-zinc-300 mb-4 last:mb-0;
+}
+
+.prose-custom ul {
+  @apply list-disc list-inside space-y-1.5 mb-4 pl-2 text-zinc-300;
+}
+
+.prose-custom ol {
+  @apply list-decimal list-inside space-y-1.5 mb-4 pl-2 text-zinc-300;
+}
+
+.prose-custom li {
+  @apply leading-relaxed;
+}
+
+.prose-custom table {
+  @apply w-full text-xs text-left text-zinc-300 border-collapse border border-zinc-800 my-4 rounded-xl overflow-hidden shadow-sm;
+}
+
+.prose-custom th {
+  @apply bg-zinc-900 font-semibold text-zinc-200 px-3 py-2 border-b border-zinc-800;
+}
+
+.prose-custom td {
+  @apply px-3 py-2 border-b border-zinc-800/60 bg-zinc-950/40;
+}
+
+.prose-custom tr:hover td {
+  @apply bg-zinc-900/50;
+}
+
+.prose-custom blockquote {
+  @apply border-l-4 border-amber-500 bg-zinc-900/60 text-zinc-300 italic px-4 py-2.5 my-4 rounded-r-xl shadow-inner;
+}
+
+.prose-custom a {
+  @apply text-sky-400 hover:text-sky-300 underline underline-offset-4 decoration-sky-500/40 hover:decoration-sky-400 transition-colors;
+}
+
+.prose-custom hr {
+  @apply border-zinc-800 my-6;
+}
+
+.prose-custom details {
+  @apply bg-zinc-900/70 border border-zinc-800 rounded-xl p-3 my-3 text-xs text-zinc-300;
+}
+
+.prose-custom summary {
+  @apply font-semibold cursor-pointer text-amber-400 hover:text-amber-300 flex items-center gap-1.5 select-none;
+}
+
+/* Callout Boxes */
+.callout-note {
+  @apply border-l-4 border-sky-500 bg-sky-500/10 text-sky-200 p-3 my-3 rounded-r-xl text-xs;
+}
+
+.callout-important {
+  @apply border-l-4 border-amber-500 bg-amber-500/10 text-amber-200 p-3 my-3 rounded-r-xl text-xs;
+}
+
+.callout-warning {
+  @apply border-l-4 border-rose-500 bg-rose-500/10 text-rose-200 p-3 my-3 rounded-r-xl text-xs;
+}
+
+.callout-tip {
+  @apply border-l-4 border-emerald-500 bg-emerald-500/10 text-emerald-200 p-3 my-3 rounded-r-xl text-xs;
+}
