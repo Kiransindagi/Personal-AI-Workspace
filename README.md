@@ -88,6 +88,18 @@ docker-compose up -d --build
 > **Note**: Ensure [Ollama](https://ollama.com/) is running locally if you want to use local models. 
 > *(Example: `ollama run qwen2.5-coder:7b`)*
 
+### 🔑 Configuring Cloud Providers (OpenRouter)
+
+To access Claude 3.5 Sonnet, GPT-4o, and other frontier cloud models, you must configure your OpenRouter API key:
+
+1. Obtain a free API key from [OpenRouter](https://openrouter.ai/).
+2. Open the **Personal AI Workspace** dashboard in your browser.
+3. Click the **⚙️ Settings** icon in the top right corner.
+4. Navigate to the **Providers** tab.
+5. Paste your OpenRouter API key into the input field and hit Save.
+
+*The key is securely stored in your local browser storage and is injected dynamically on stream execution. We do NOT store your cloud API keys in the database.*
+
 <br>
 
 <details>
